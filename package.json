@@ -1,0 +1,34 @@
+{
+  "name": "salasar-traders-site",
+  "version": "1.0.0",
+  "description": "A B2B website for Salasar Traders, Nagpur, showcasing products like PVC pipes, GI pipes, and HDPE sprinkler pipes.",
+  "main": "src/app/page.tsx",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "B2B",
+    "trading",
+    "pipes",
+    "Salasar Traders",
+    "Next.js",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest"
+  },
+  "devDependencies": {
+    "eslint": "latest",
+    "eslint-config-next": "latest"
+  }
+}
